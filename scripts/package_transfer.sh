@@ -13,6 +13,8 @@ if [[ -z "${DEST}" ]]; then
   exit 2
 fi
 
+# Includes data/shards + data/sample/parts (tracked). Excludes local outputs/logs/venvs.
+# If articles.jsonl is missing after clone, run: python scripts/assemble_sample.py
 EXCLUDES=(
   "--exclude=.git/"
   "--exclude=.venv/"
@@ -20,6 +22,7 @@ EXCLUDES=(
   "--exclude=outputs/"
   "--exclude=logs/"
   "--exclude=*.tmp"
+  "--exclude=transfer/"
 )
 
 echo "ROOT=$ROOT"

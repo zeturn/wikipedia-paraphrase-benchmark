@@ -34,11 +34,9 @@ models/**/*.pt
 models/**/*.gguf
 data/raw/**
 !data/raw/.gitkeep
-data/sample/**
-!data/sample/.gitkeep
-!data/sample/README.md
-data/shards/**
-!data/shards/.gitkeep
+# Assembled sample (rebuild with: python scripts/assemble_sample.py)
+data/sample/articles.jsonl
+
 outputs/**
 !outputs/.gitkeep
 logs/**
@@ -49,10 +47,9 @@ logs/**
 .DS_Store
 Thumbs.db
 
-# Transfer packages
+# Transfer packages (not sample parts/)
 *.tar
 *.tar.gz
 *.zip
 transfer/
-*.part
 *.split

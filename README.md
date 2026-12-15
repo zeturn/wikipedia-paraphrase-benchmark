@@ -47,12 +47,26 @@ python scripts/create_shards.py           # 72 shards by token load
 python scripts/verify_artifacts.py
 ```
 
-## Cluster run (ARM64 / GB200)
+## Classmate / HPC handoff (clone → transfer → run)
 
-1. Copy `configs/cluster.example.yaml` → `configs/cluster.yaml` and fill **REQUIRED** site fields.
-2. Transfer repo + weights (`scripts/package_transfer.sh` / rsync). **Do not** copy x86 venvs.
-3. Use site CUDA ≥ 12.8 + ARM64 vLLM/torch.
-4. Submit:
+Pilot **sample parts** and all **72 shards** are in git. After clone you can transfer the tree to HPC without regenerating data.
+
+```bash
+git clone https://github.com/zeturn/wikipedia-paraphrase-benchmark.git
+cd wikipedia-paraphrase-benchmark
+
+# Optional: rebuild full articles.jsonl from parts (eval / re-shard)
+python scripts/assemble_sample.py
+
+# Model weights are NOT in git (~61GB). Download on a networked machine:
+python scripts/download_model.py
+
+# Copy configs/cluster.example.yaml → configs/cluster.yaml (fill site fields)
+# Prefer rsync; do not copy x86 .venv to ARM64:
+bash scripts/package_transfer.sh user@login:/scratch/wikipedia-paraphrase-benchmark rsync
+```
+
+On the cluster (ARM64 / CUDA ≥ 12.8 + site vLLM):
 
 ```bash
 mkdir -p logs outputs
@@ -62,6 +76,13 @@ RUN_ID=pilot-001 bash slurm/submit.sh scale
 RUN_ID=pilot-001 bash slurm/submit.sh full
 RUN_ID=pilot-001 GPU_HOURS=<measured> bash slurm/submit.sh eval
 ```
+
+## Cluster run (ARM64 / GB200)
+
+1. Copy `configs/cluster.example.yaml` → `configs/cluster.yaml` and fill **REQUIRED** site fields.
+2. Transfer repo + weights (`scripts/package_transfer.sh` / rsync). **Do not** copy x86 venvs.
+3. Use site CUDA ≥ 12.8 + ARM64 vLLM/torch.
+4. Submit with the commands above.
 
 ## Model policy
 

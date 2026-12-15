@@ -1,0 +1,11 @@
+{
+  "source": "articles.jsonl",
+  "n_parts": 2,
+  "n_lines": 10000,
+  "max_bytes": 47185920,
+  "sha256": "8e3c3e6f163d2a39abe39ca3302061fcd183c8a1234a0dfa9705b7db94c8c564",
+  "parts": [
+    "articles.jsonl.part000",
+    "articles.jsonl.part001"
+  ]
+}

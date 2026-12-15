@@ -1,0 +1,439 @@
+{
+  "n_shards": 72,
+  "n_chunks_total": 54862,
+  "n_articles": 10000,
+  "shards": [
+    {
+      "shard": 0,
+      "n_chunks": 742,
+      "estimated_tokens": 476216,
+      "path": "data/shards/shard_000.jsonl"
+    },
+    {
+      "shard": 1,
+      "n_chunks": 752,
+      "estimated_tokens": 476216,
+      "path": "data/shards/shard_001.jsonl"
+    },
+    {
+      "shard": 2,
+      "n_chunks": 757,
+      "estimated_tokens": 476216,
+      "path": "data/shards/shard_002.jsonl"
+    },
+    {
+      "shard": 3,
+      "n_chunks": 759,
+      "estimated_tokens": 476216,
+      "path": "data/shards/shard_003.jsonl"
+    },
+    {
+      "shard": 4,
+      "n_chunks": 759,
+      "estimated_tokens": 476216,
+      "path": "data/shards/shard_004.jsonl"
+    },
+    {
+      "shard": 5,
+      "n_chunks": 759,
+      "estimated_tokens": 476216,
+      "path": "data/shards/shard_005.jsonl"
+    },
+    {
+      "shard": 6,
+      "n_chunks": 760,
+      "estimated_tokens": 476216,
+      "path": "data/shards/shard_006.jsonl"
+    },
+    {
+      "shard": 7,
+      "n_chunks": 761,
+      "estimated_tokens": 476216,
+      "path": "data/shards/shard_007.jsonl"
+    },
+    {
+      "shard": 8,
+      "n_chunks": 761,
+      "estimated_tokens": 476216,
+      "path": "data/shards/shard_008.jsonl"
+    },
+    {
+      "shard": 9,
+      "n_chunks": 761,
+      "estimated_tokens": 476216,
+      "path": "data/shards/shard_009.jsonl"
+    },
+    {
+      "shard": 10,
+      "n_chunks": 761,
+      "estimated_tokens": 476216,
+      "path": "data/shards/shard_010.jsonl"
+    },
+    {
+      "shard": 11,
+      "n_chunks": 762,
+      "estimated_tokens": 476216,
+      "path": "data/shards/shard_011.jsonl"
+    },
+    {
+      "shard": 12,
+      "n_chunks": 763,
+      "estimated_tokens": 476224,
+      "path": "data/shards/shard_012.jsonl"
+    },
+    {
+      "shard": 13,
+      "n_chunks": 763,
+      "estimated_tokens": 476224,
+      "path": "data/shards/shard_013.jsonl"
+    },
+    {
+      "shard": 14,
+      "n_chunks": 763,
+      "estimated_tokens": 476221,
+      "path": "data/shards/shard_014.jsonl"
+    },
+    {
+      "shard": 15,
+      "n_chunks": 763,
+      "estimated_tokens": 476220,
+      "path": "data/shards/shard_015.jsonl"
+    },
+    {
+      "shard": 16,
+      "n_chunks": 762,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_016.jsonl"
+    },
+    {
+      "shard": 17,
+      "n_chunks": 762,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_017.jsonl"
+    },
+    {
+      "shard": 18,
+      "n_chunks": 762,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_018.jsonl"
+    },
+    {
+      "shard": 19,
+      "n_chunks": 762,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_019.jsonl"
+    },
+    {
+      "shard": 20,
+      "n_chunks": 762,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_020.jsonl"
+    },
+    {
+      "shard": 21,
+      "n_chunks": 762,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_021.jsonl"
+    },
+    {
+      "shard": 22,
+      "n_chunks": 762,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_022.jsonl"
+    },
+    {
+      "shard": 23,
+      "n_chunks": 762,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_023.jsonl"
+    },
+    {
+      "shard": 24,
+      "n_chunks": 762,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_024.jsonl"
+    },
+    {
+      "shard": 25,
+      "n_chunks": 762,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_025.jsonl"
+    },
+    {
+      "shard": 26,
+      "n_chunks": 762,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_026.jsonl"
+    },
+    {
+      "shard": 27,
+      "n_chunks": 762,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_027.jsonl"
+    },
+    {
+      "shard": 28,
+      "n_chunks": 763,
+      "estimated_tokens": 476216,
+      "path": "data/shards/shard_028.jsonl"
+    },
+    {
+      "shard": 29,
+      "n_chunks": 763,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_029.jsonl"
+    },
+    {
+      "shard": 30,
+      "n_chunks": 763,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_030.jsonl"
+    },
+    {
+      "shard": 31,
+      "n_chunks": 763,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_031.jsonl"
+    },
+    {
+      "shard": 32,
+      "n_chunks": 763,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_032.jsonl"
+    },
+    {
+      "shard": 33,
+      "n_chunks": 763,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_033.jsonl"
+    },
+    {
+      "shard": 34,
+      "n_chunks": 763,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_034.jsonl"
+    },
+    {
+      "shard": 35,
+      "n_chunks": 763,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_035.jsonl"
+    },
+    {
+      "shard": 36,
+      "n_chunks": 763,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_036.jsonl"
+    },
+    {
+      "shard": 37,
+      "n_chunks": 763,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_037.jsonl"
+    },
+    {
+      "shard": 38,
+      "n_chunks": 763,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_038.jsonl"
+    },
+    {
+      "shard": 39,
+      "n_chunks": 763,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_039.jsonl"
+    },
+    {
+      "shard": 40,
+      "n_chunks": 763,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_040.jsonl"
+    },
+    {
+      "shard": 41,
+      "n_chunks": 763,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_041.jsonl"
+    },
+    {
+      "shard": 42,
+      "n_chunks": 763,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_042.jsonl"
+    },
+    {
+      "shard": 43,
+      "n_chunks": 763,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_043.jsonl"
+    },
+    {
+      "shard": 44,
+      "n_chunks": 763,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_044.jsonl"
+    },
+    {
+      "shard": 45,
+      "n_chunks": 763,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_045.jsonl"
+    },
+    {
+      "shard": 46,
+      "n_chunks": 763,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_046.jsonl"
+    },
+    {
+      "shard": 47,
+      "n_chunks": 763,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_047.jsonl"
+    },
+    {
+      "shard": 48,
+      "n_chunks": 763,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_048.jsonl"
+    },
+    {
+      "shard": 49,
+      "n_chunks": 763,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_049.jsonl"
+    },
+    {
+      "shard": 50,
+      "n_chunks": 763,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_050.jsonl"
+    },
+    {
+      "shard": 51,
+      "n_chunks": 763,
+      "estimated_tokens": 476216,
+      "path": "data/shards/shard_051.jsonl"
+    },
+    {
+      "shard": 52,
+      "n_chunks": 763,
+      "estimated_tokens": 476216,
+      "path": "data/shards/shard_052.jsonl"
+    },
+    {
+      "shard": 53,
+      "n_chunks": 763,
+      "estimated_tokens": 476216,
+      "path": "data/shards/shard_053.jsonl"
+    },
+    {
+      "shard": 54,
+      "n_chunks": 763,
+      "estimated_tokens": 476216,
+      "path": "data/shards/shard_054.jsonl"
+    },
+    {
+      "shard": 55,
+      "n_chunks": 763,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_055.jsonl"
+    },
+    {
+      "shard": 56,
+      "n_chunks": 763,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_056.jsonl"
+    },
+    {
+      "shard": 57,
+      "n_chunks": 763,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_057.jsonl"
+    },
+    {
+      "shard": 58,
+      "n_chunks": 763,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_058.jsonl"
+    },
+    {
+      "shard": 59,
+      "n_chunks": 763,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_059.jsonl"
+    },
+    {
+      "shard": 60,
+      "n_chunks": 763,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_060.jsonl"
+    },
+    {
+      "shard": 61,
+      "n_chunks": 763,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_061.jsonl"
+    },
+    {
+      "shard": 62,
+      "n_chunks": 763,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_062.jsonl"
+    },
+    {
+      "shard": 63,
+      "n_chunks": 763,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_063.jsonl"
+    },
+    {
+      "shard": 64,
+      "n_chunks": 763,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_064.jsonl"
+    },
+    {
+      "shard": 65,
+      "n_chunks": 763,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_065.jsonl"
+    },
+    {
+      "shard": 66,
+      "n_chunks": 763,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_066.jsonl"
+    },
+    {
+      "shard": 67,
+      "n_chunks": 763,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_067.jsonl"
+    },
+    {
+      "shard": 68,
+      "n_chunks": 763,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_068.jsonl"
+    },
+    {
+      "shard": 69,
+      "n_chunks": 763,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_069.jsonl"
+    },
+    {
+      "shard": 70,
+      "n_chunks": 763,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_070.jsonl"
+    },
+    {
+      "shard": 71,
+      "n_chunks": 763,
+      "estimated_tokens": 476215,
+      "path": "data/shards/shard_071.jsonl"
+    }
+  ]
+}
