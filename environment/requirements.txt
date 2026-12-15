@@ -1,0 +1,17 @@
+# Local/dev CPU dependencies (x86_64 or aarch64).
+# On GB200 cluster: DO NOT copy this venv. Use site ARM64 CUDA>=12.8 + matching vLLM/torch wheels.
+
+pyyaml>=6.0
+numpy>=1.26
+pandas>=2.1
+pyarrow>=14.0
+tqdm>=4.66
+huggingface_hub>=0.23
+transformers>=4.51.0
+tokenizers>=0.20
+safetensors>=0.4
+pytest>=8.0
+
+# Cluster GPU extras (install separately from ARM64-compatible indexes):
+#   torch (CUDA 12.8+ / Blackwell)
+#   vllm (>=0.8, ARM64 build with SM100 support)

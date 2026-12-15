@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wikipedia-paraphrase-benchmark"
+version = "0.1.0"
+description = "Pilot study: information-preserving Chinese Wikipedia paraphrase with Qwen3-30B-A3B-Base via vLLM"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+authors = [{ name = "wikipedia-paraphrase-benchmark contributors" }]
+dependencies = [
+  "pyyaml>=6.0",
+  "numpy>=1.26",
+  "pandas>=2.1",
+  "pyarrow>=14.0",
+  "tqdm>=4.66",
+  "huggingface_hub>=0.23",
+  "transformers>=4.51.0",
+  "tokenizers>=0.20",
+  "safetensors>=0.4",
+]
+
+[project.optional-dependencies]
+# Cluster GPU stack — install from ARM64/CUDA-compatible wheels on GB200 nodes.
+# Do NOT copy an x86_64 venv to the cluster.
+vllm = [
+  "vllm>=0.8.0",
+  "torch>=2.6.0",
+]
+dev = [
+  "pytest>=8.0",
+  "ruff>=0.6",
+]
+
+[project.scripts]
+wiki-paraphrase-prepare = "wiki_paraphrase.cli:prepare_main"
+wiki-paraphrase-infer = "wiki_paraphrase.cli:infer_main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

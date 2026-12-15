@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+.env
+.python-version
+
+# Tooling / IDE
+.idea/
+.vscode/
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Secrets
+*.pem
+*.key
+credentials*
+.hf_token
+.openai_api_key
+
+# Large local artifacts (keep structure via .gitkeep)
+models/Qwen3-30B-A3B-Base/
+models/**/*.safetensors
+models/**/*.bin
+models/**/*.pt
+models/**/*.gguf
+data/raw/**
+!data/raw/.gitkeep
+data/sample/**
+!data/sample/.gitkeep
+!data/sample/README.md
+data/shards/**
+!data/shards/.gitkeep
+outputs/**
+!outputs/.gitkeep
+logs/**
+!logs/.gitkeep
+**/__pycache__/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Transfer packages
+*.tar
+*.tar.gz
+*.zip
+transfer/
+*.part
+*.split

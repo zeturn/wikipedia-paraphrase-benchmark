@@ -1,0 +1,83 @@
+experiment:
+  name: wikipedia-paraphrase-pilot
+  run_id_prefix: pilot
+  language: zh
+  seed: 42
+  prompt_path: prompts/paraphrase_zh.txt
+  prompt_version: v1
+  schema_version: "1.0"
+
+model:
+  hf_id: Qwen/Qwen3-30B-A3B-Base
+  # Pin exact Hub revision for reproducibility. download_model.py verifies files.
+  revision: 1b75feb79f60b8dc6c5bc769a898c206a1c6a4f9
+  local_dir: models/Qwen3-30B-A3B-Base
+  dtype: bfloat16
+  # No quantization. No Instruct/Chat/Thinking variants.
+  allow_quantization: false
+
+data:
+  # Read-only adapter over local ACGWiki SQLite (zhwiki rows = Chinese Wikipedia 2026-02-01).
+  # Do not modify/move/delete the source DB.
+  source:
+    adapter: acgwiki_sqlite
+    path: ../ACGWiki/data/acgwiki.db
+    source_filter: zhwiki
+    snapshot_date: "2026-02-01"
+    language: zh
+    license_note: "Chinese Wikipedia content typically under CC BY-SA; retain attribution."
+  sample:
+    n_articles: 10000
+    seed: 42
+    # Stratify by tokenizer length percentiles (and category root when available).
+    length_strata: 10
+    exclude_redirects: true
+    exclude_empty_body: true
+    exclude_disambiguation: false
+    min_wikitext_chars: 40
+    output_articles: data/sample/articles.jsonl
+    output_manifest: data/sample/manifest.json
+  shards:
+    n_shards: 72
+    output_dir: data/shards
+    balance_by: estimated_tokens
+
+chunking:
+  target_tokens: 1024
+  max_tokens: 1536
+  # Prefer section / paragraph / sentence boundaries; no silent truncation; no overlap.
+  preserve_section_titles: true
+  handle_infobox_separately: true
+
+inference:
+  engine: vllm_offline
+  dtype: bfloat16
+  temperature: 0.3
+  top_p: 0.95
+  top_k: -1
+  seed: 42
+  tensor_parallel_size: 1
+  max_model_len: 8192
+  gpu_memory_utilization: 0.85
+  enable_prefix_caching: true
+  generation_config: vllm
+  n: 1
+  # max_tokens = ceil(source_token_count * max_tokens_ratio) + max_tokens_bias
+  max_tokens_ratio: 1.5
+  max_tokens_bias: 128
+  stop_sequences:
+    - "[END_REWRITE]"
+    - "[原文]"
+  end_marker: "[END_REWRITE]"
+  max_attempts: 2
+  # Workers: 1 GPU = 1 vLLM process
+  workers: 72
+
+evaluation:
+  human_review_sample_size: 300
+  human_review_seed: 42
+  include_anomaly_extra: true
+
+paths:
+  outputs_dir: outputs
+  logs_dir: logs

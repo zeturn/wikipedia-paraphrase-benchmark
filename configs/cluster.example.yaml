@@ -1,0 +1,45 @@
+# Copy to configs/cluster.yaml and fill REQUIRED fields before Slurm submission.
+# Do NOT invent partition/account names — ask your cluster admin.
+
+cluster:
+  name: REQUIRED          # e.g. site cluster nickname
+  scheduler: slurm
+  arch: aarch64
+  gpu_arch: blackwell_sm100
+  max_gpus: 72
+  # REQUIRED: set by site
+  partition: REQUIRED
+  account: REQUIRED
+  qos: ""                 # optional
+  gres: gpu:1             # adjust to site GRES name if different
+  constraint: ""          # optional, e.g. gb200
+  modules: []             # optional environment modules to `module load`
+  container:
+    # Prefer site-provided ARM64 CUDA/vLLM image. Leave empty to use bare modules.
+    image: ""
+    # Example: /shared/containers/vllm-cuda12.8-arm64.sif
+    runtime: ""           # apptainer|singularity|enroot|none
+  filesystem:
+    project_root: REQUIRED   # absolute path on shared FS after transfer
+    model_cache_node: /tmp/wiki_paraphrase_model_cache
+    # Stagger worker starts to avoid 72× simultaneous 61GB reads
+    model_load_stagger_seconds: 15
+  cuda:
+    min_version: "12.8"
+  slurm_defaults:
+    nodes: 1
+    ntasks: 1
+    cpus_per_task: 8
+    mem: 64G
+    time: "04:00:00"
+    array: "0-71%72"
+
+transfer:
+  # Large artifacts stay local; sync with rsync/scp — not plain git.
+  prefer: rsync
+  exclude:
+    - .git/
+    - .venv/
+    - __pycache__/
+    - outputs/
+    - logs/
